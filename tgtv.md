@@ -1,6 +1,6 @@
 # tgtv Project
 
-## Tech Stack
+## Go Stack
 
 * CLI: https://github.com/peterbourgon/ff (https://github.com/urfave/cli)
 * TG: https://github.com/tucnak/telebot
