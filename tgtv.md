@@ -10,3 +10,10 @@
 # 3
 * KV: https://github.com/flower-corp/rosedb (**Trial**) // kv with pattern scan + zsets
 * FSM https://github.com/ryanfaerman/fsm 
+
+```
+b.fsm = fsm.Machine{
+  Subject: b,
+  Rules: fsm.CreateRuleset(T{"idle", "message"}, T{"message", "command"}, T{"command", "idle"})
+}
+b.fsmContext = FSMContext{...}
